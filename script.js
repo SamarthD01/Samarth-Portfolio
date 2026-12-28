@@ -1,4 +1,4 @@
-const body = document.body;
+﻿const body = document.body;
 const themeButton = document.querySelector('#theme-toggle');
 const themeIcon = themeButton?.querySelector('i');
 const menuButton = document.querySelector('.menu-toggle');
